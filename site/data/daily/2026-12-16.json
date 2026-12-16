@@ -2,7 +2,7 @@
   "schema_version": "daily-odds-1",
   "date": "2026-12-16",
   "status": "no update",
-  "collected_at": "2026-12-16T00:48:35.209Z",
+  "collected_at": "2026-12-16T15:40:57.194Z",
   "read_basis": "none",
   "markets": [
     {
@@ -17,7 +17,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -33,7 +33,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -49,7 +49,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -65,7 +65,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -81,7 +81,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -97,7 +97,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -113,7 +113,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -129,7 +129,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -145,7 +145,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -161,7 +161,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -177,7 +177,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -193,7 +193,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -209,7 +209,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -225,7 +225,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -241,7 +241,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -257,7 +257,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -273,7 +273,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -289,7 +289,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -305,7 +305,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -321,7 +321,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -337,7 +337,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -353,7 +353,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -369,7 +369,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -385,7 +385,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -401,7 +401,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -417,7 +417,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -433,7 +433,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -449,7 +449,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -465,7 +465,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -481,7 +481,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -497,7 +497,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -513,7 +513,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -529,7 +529,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -545,7 +545,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -561,7 +561,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -577,7 +577,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -593,7 +593,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -609,7 +609,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -625,7 +625,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -641,7 +641,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -657,7 +657,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -673,7 +673,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -689,7 +689,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -705,7 +705,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     },
@@ -721,7 +721,7 @@
       "volume_status": "no update",
       "volume_basis": null,
       "source_url": null,
-      "fetched_at": "2026-12-16T00:48:35.209Z",
+      "fetched_at": "2026-12-16T15:40:57.194Z",
       "observed_at": null,
       "read_error": "no update"
     }

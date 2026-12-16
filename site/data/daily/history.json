@@ -1,6 +1,6 @@
 {
   "schema_version": "daily-history-1",
-  "updated_at": "2026-12-16T00:48:35.209Z",
+  "updated_at": "2026-12-16T15:40:57.194Z",
   "tracked_market_ids": [
     "3215008",
     "3215007",
@@ -25720,7 +25720,7 @@
     {
       "date": "2026-12-16",
       "status": "no update",
-      "collected_at": "2026-12-16T00:48:35.209Z",
+      "collected_at": "2026-12-16T15:40:57.194Z",
       "rule_status": "no baseline",
       "pick_market_id": null,
       "markets": [
@@ -25730,7 +25730,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25739,7 +25739,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25748,7 +25748,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25757,7 +25757,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25766,7 +25766,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25775,7 +25775,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25784,7 +25784,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25793,7 +25793,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25802,7 +25802,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25811,7 +25811,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25820,7 +25820,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25829,7 +25829,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25838,7 +25838,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25847,7 +25847,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25856,7 +25856,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25865,7 +25865,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25874,7 +25874,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25883,7 +25883,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25892,7 +25892,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25901,7 +25901,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25910,7 +25910,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25919,7 +25919,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25928,7 +25928,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25937,7 +25937,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25946,7 +25946,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25955,7 +25955,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25964,7 +25964,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25973,7 +25973,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25982,7 +25982,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -25991,7 +25991,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26000,7 +26000,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26009,7 +26009,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26018,7 +26018,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26027,7 +26027,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26036,7 +26036,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26045,7 +26045,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26054,7 +26054,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26063,7 +26063,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26072,7 +26072,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26081,7 +26081,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26090,7 +26090,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26099,7 +26099,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26108,7 +26108,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26117,7 +26117,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         },
         {
@@ -26126,7 +26126,7 @@
           "odds": null,
           "volume_24h_usd": null,
           "source_url": null,
-          "fetched_at": "2026-12-16T00:48:35.209Z",
+          "fetched_at": "2026-12-16T15:40:57.194Z",
           "observed_at": null
         }
       ]
